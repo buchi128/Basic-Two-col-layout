@@ -1,0 +1,22 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+.grid-container {
+  display: grid;
+  grid-template-columns: 1fr 200px; /* Main content takes 1 fraction, sidebar is 200px */
+  grid-template-rows: auto 1fr auto; /* Header and footer auto height, main content takes 1 fraction */
+  grid-template-areas:
+    "header header"
+    "main sidebar"
+    "footer footer";
+    background-color: cornflowerblue;
+    color: white;
+    justify-content: space-between;
+    padding: 20px 20px;
+}
+header { grid-area: header; }
+main { grid-area: main; }
+aside { grid-area: sidebar; }
+footer { grid-area: footer; }
